@@ -1,0 +1,1 @@
+A lightweight Redis-based chat memory system that stores recent user messages with an automatic time-to-live (TTL). Ideal for chatbots, conversational AI, rate-limited logs, and short-term session memory.
